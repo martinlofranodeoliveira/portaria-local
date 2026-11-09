@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-09T04:52:28.082539Z",
+  "title": "Design System: Portaria Local",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta azul",
+        "tonalRamp": [
+          "oklch(15% 0.0395 244.00)",
+          "oklch(26.43% 0.0395 244.00)",
+          "oklch(37.86% 0.0395 244.00)",
+          "oklch(49.29% 0.0395 244.00)",
+          "oklch(60.71% 0.0395 244.00)",
+          "oklch(72.14% 0.0395 244.00)",
+          "oklch(83.57% 0.0395 244.00)",
+          "oklch(95% 0.0395 244.00)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Ardósia de leitura",
+        "tonalRamp": [
+          "oklch(15% 0.0274 232.43)",
+          "oklch(26.43% 0.0274 232.43)",
+          "oklch(37.86% 0.0274 232.43)",
+          "oklch(49.29% 0.0274 232.43)",
+          "oklch(60.71% 0.0274 232.43)",
+          "oklch(72.14% 0.0274 232.43)",
+          "oklch(83.57% 0.0274 232.43)",
+          "oklch(95% 0.0274 232.43)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Papel azul-cinza",
+        "tonalRamp": [
+          "oklch(15% 0.0051 228.82)",
+          "oklch(26.43% 0.0051 228.82)",
+          "oklch(37.86% 0.0051 228.82)",
+          "oklch(49.29% 0.0051 228.82)",
+          "oklch(60.71% 0.0051 228.82)",
+          "oklch(72.14% 0.0051 228.82)",
+          "oklch(83.57% 0.0051 228.82)",
+          "oklch(95% 0.0051 228.82)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Ficha branca",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26.43% 0.0000 0.00)",
+          "oklch(37.86% 0.0000 0.00)",
+          "oklch(49.29% 0.0000 0.00)",
+          "oklch(60.71% 0.0000 0.00)",
+          "oklch(72.14% 0.0000 0.00)",
+          "oklch(83.57% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Divisória fria",
+        "tonalRamp": [
+          "oklch(15% 0.0137 233.77)",
+          "oklch(26.43% 0.0137 233.77)",
+          "oklch(37.86% 0.0137 233.77)",
+          "oklch(49.29% 0.0137 233.77)",
+          "oklch(60.71% 0.0137 233.77)",
+          "oklch(72.14% 0.0137 233.77)",
+          "oklch(83.57% 0.0137 233.77)",
+          "oklch(95% 0.0137 233.77)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Petróleo de ação",
+        "tonalRamp": [
+          "oklch(15% 0.0777 204.44)",
+          "oklch(26.43% 0.0777 204.44)",
+          "oklch(37.86% 0.0777 204.44)",
+          "oklch(49.29% 0.0777 204.44)",
+          "oklch(60.71% 0.0777 204.44)",
+          "oklch(72.14% 0.0777 204.44)",
+          "oklch(83.57% 0.0777 204.44)",
+          "oklch(95% 0.0777 204.44)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Petróleo profundo",
+        "tonalRamp": [
+          "oklch(15% 0.0655 205.26)",
+          "oklch(26.43% 0.0655 205.26)",
+          "oklch(37.86% 0.0655 205.26)",
+          "oklch(49.29% 0.0655 205.26)",
+          "oklch(60.71% 0.0655 205.26)",
+          "oklch(72.14% 0.0655 205.26)",
+          "oklch(83.57% 0.0655 205.26)",
+          "oklch(95% 0.0655 205.26)"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Terracota de erro",
+        "tonalRamp": [
+          "oklch(15% 0.1470 28.16)",
+          "oklch(26.43% 0.1470 28.16)",
+          "oklch(37.86% 0.1470 28.16)",
+          "oklch(49.29% 0.1470 28.16)",
+          "oklch(60.71% 0.1470 28.16)",
+          "oklch(72.14% 0.1470 28.16)",
+          "oklch(83.57% 0.1470 28.16)",
+          "oklch(95% 0.1470 28.16)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Âmbar de foco",
+        "tonalRamp": [
+          "oklch(15% 0.1420 49.68)",
+          "oklch(26.43% 0.1420 49.68)",
+          "oklch(37.86% 0.1420 49.68)",
+          "oklch(49.29% 0.1420 49.68)",
+          "oklch(60.71% 0.1420 49.68)",
+          "oklch(72.14% 0.1420 49.68)",
+          "oklch(83.57% 0.1420 49.68)",
+          "oklch(95% 0.1420 49.68)"
+        ]
+      },
+      "botao-borda": {
+        "role": "neutral",
+        "displayName": "Borda de botão",
+        "tonalRamp": [
+          "oklch(15% 0.0190 232.57)",
+          "oklch(26.43% 0.0190 232.57)",
+          "oklch(37.86% 0.0190 232.57)",
+          "oklch(49.29% 0.0190 232.57)",
+          "oklch(60.71% 0.0190 232.57)",
+          "oklch(72.14% 0.0190 232.57)",
+          "oklch(83.57% 0.0190 232.57)",
+          "oklch(95% 0.0190 232.57)"
+        ]
+      },
+      "botao-hover": {
+        "role": "neutral",
+        "displayName": "Botão em hover",
+        "tonalRamp": [
+          "oklch(15% 0.0105 219.59)",
+          "oklch(26.43% 0.0105 219.59)",
+          "oklch(37.86% 0.0105 219.59)",
+          "oklch(49.29% 0.0105 219.59)",
+          "oklch(60.71% 0.0105 219.59)",
+          "oklch(72.14% 0.0105 219.59)",
+          "oklch(83.57% 0.0105 219.59)",
+          "oklch(95% 0.0105 219.59)"
+        ]
+      },
+      "botao-ativo": {
+        "role": "neutral",
+        "displayName": "Botão acionado",
+        "tonalRamp": [
+          "oklch(15% 0.0150 218.06)",
+          "oklch(26.43% 0.0150 218.06)",
+          "oklch(37.86% 0.0150 218.06)",
+          "oklch(49.29% 0.0150 218.06)",
+          "oklch(60.71% 0.0150 218.06)",
+          "oklch(72.14% 0.0150 218.06)",
+          "oklch(83.57% 0.0150 218.06)",
+          "oklch(95% 0.0150 218.06)"
+        ]
+      },
+      "campo-borda": {
+        "role": "neutral",
+        "displayName": "Borda de campo",
+        "tonalRamp": [
+          "oklch(15% 0.0227 230.63)",
+          "oklch(26.43% 0.0227 230.63)",
+          "oklch(37.86% 0.0227 230.63)",
+          "oklch(49.29% 0.0227 230.63)",
+          "oklch(60.71% 0.0227 230.63)",
+          "oklch(72.14% 0.0227 230.63)",
+          "oklch(83.57% 0.0227 230.63)",
+          "oklch(95% 0.0227 230.63)"
+        ]
+      },
+      "campo-somente-leitura": {
+        "role": "neutral",
+        "displayName": "Campo somente para leitura",
+        "tonalRamp": [
+          "oklch(15% 0.0055 211.04)",
+          "oklch(26.43% 0.0055 211.04)",
+          "oklch(37.86% 0.0055 211.04)",
+          "oklch(49.29% 0.0055 211.04)",
+          "oklch(60.71% 0.0055 211.04)",
+          "oklch(72.14% 0.0055 211.04)",
+          "oklch(83.57% 0.0055 211.04)",
+          "oklch(95% 0.0055 211.04)"
+        ]
+      },
+      "ausente-fundo": {
+        "role": "neutral",
+        "displayName": "Fundo de ausência",
+        "tonalRamp": [
+          "oklch(15% 0.0076 228.86)",
+          "oklch(26.43% 0.0076 228.86)",
+          "oklch(37.86% 0.0076 228.86)",
+          "oklch(49.29% 0.0076 228.86)",
+          "oklch(60.71% 0.0076 228.86)",
+          "oklch(72.14% 0.0076 228.86)",
+          "oklch(83.57% 0.0076 228.86)",
+          "oklch(95% 0.0076 228.86)"
+        ]
+      },
+      "ausente-texto": {
+        "role": "neutral",
+        "displayName": "Texto de ausência",
+        "tonalRamp": [
+          "oklch(15% 0.0372 234.32)",
+          "oklch(26.43% 0.0372 234.32)",
+          "oklch(37.86% 0.0372 234.32)",
+          "oklch(49.29% 0.0372 234.32)",
+          "oklch(60.71% 0.0372 234.32)",
+          "oklch(72.14% 0.0372 234.32)",
+          "oklch(83.57% 0.0372 234.32)",
+          "oklch(95% 0.0372 234.32)"
+        ]
+      },
+      "presente-fundo": {
+        "role": "neutral",
+        "displayName": "Fundo de presença",
+        "tonalRamp": [
+          "oklch(15% 0.0226 175.93)",
+          "oklch(26.43% 0.0226 175.93)",
+          "oklch(37.86% 0.0226 175.93)",
+          "oklch(49.29% 0.0226 175.93)",
+          "oklch(60.71% 0.0226 175.93)",
+          "oklch(72.14% 0.0226 175.93)",
+          "oklch(83.57% 0.0226 175.93)",
+          "oklch(95% 0.0226 175.93)"
+        ]
+      },
+      "presente-texto": {
+        "role": "neutral",
+        "displayName": "Texto de presença",
+        "tonalRamp": [
+          "oklch(15% 0.0691 174.05)",
+          "oklch(26.43% 0.0691 174.05)",
+          "oklch(37.86% 0.0691 174.05)",
+          "oklch(49.29% 0.0691 174.05)",
+          "oklch(60.71% 0.0691 174.05)",
+          "oklch(72.14% 0.0691 174.05)",
+          "oklch(83.57% 0.0691 174.05)",
+          "oklch(95% 0.0691 174.05)"
+        ]
+      },
+      "lista-fundo": {
+        "role": "neutral",
+        "displayName": "Fundo da lista",
+        "tonalRamp": [
+          "oklch(15% 0.0025 228.78)",
+          "oklch(26.43% 0.0025 228.78)",
+          "oklch(37.86% 0.0025 228.78)",
+          "oklch(49.29% 0.0025 228.78)",
+          "oklch(60.71% 0.0025 228.78)",
+          "oklch(72.14% 0.0025 228.78)",
+          "oklch(83.57% 0.0025 228.78)",
+          "oklch(95% 0.0025 228.78)"
+        ]
+      },
+      "lista-cabecalho": {
+        "role": "neutral",
+        "displayName": "Cabeçalho da lista",
+        "tonalRamp": [
+          "oklch(15% 0.0095 222.06)",
+          "oklch(26.43% 0.0095 222.06)",
+          "oklch(37.86% 0.0095 222.06)",
+          "oklch(49.29% 0.0095 222.06)",
+          "oklch(60.71% 0.0095 222.06)",
+          "oklch(72.14% 0.0095 222.06)",
+          "oklch(83.57% 0.0095 222.06)",
+          "oklch(95% 0.0095 222.06)"
+        ]
+      },
+      "lista-selecao": {
+        "role": "primary",
+        "displayName": "Seleção na lista",
+        "tonalRamp": [
+          "oklch(15% 0.0162 206.43)",
+          "oklch(26.43% 0.0162 206.43)",
+          "oklch(37.86% 0.0162 206.43)",
+          "oklch(49.29% 0.0162 206.43)",
+          "oklch(60.71% 0.0162 206.43)",
+          "oklch(72.14% 0.0162 206.43)",
+          "oklch(83.57% 0.0162 206.43)",
+          "oklch(95% 0.0162 206.43)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Nome do aplicativo",
+        "purpose": "Cabeçalho de Portaria Local."
+      },
+      "headline": {
+        "displayName": "Pessoa em conferência",
+        "purpose": "Nome do cadastro selecionado; variantes responsivas descritas em DESIGN.md."
+      },
+      "title": {
+        "displayName": "Título de área",
+        "purpose": "Recepção, participantes e histórico."
+      },
+      "body": {
+        "displayName": "Texto de trabalho",
+        "purpose": "Instruções, estado e horários."
+      },
+      "label": {
+        "displayName": "Rótulo de campo",
+        "purpose": "Identificação dos controles."
+      },
+      "metadata": {
+        "displayName": "Metadados compactos",
+        "purpose": "ID, ajuda e registros no desktop."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialogo-confirmacao",
+        "value": "0 16px 60px #172b3b38",
+        "purpose": "Único relevo persistente; confirmação modal."
+      }
+    ],
+    "motion": [
+      {
+        "name": "registro-criado",
+        "value": "180ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Contorno da nova linha vai de 2px com offset 2px a zero; reduced-motion desativa."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "largo",
+        "value": "min-width:1450px"
+      },
+      {
+        "name": "intermediario",
+        "value": "max-width:1000px"
+      },
+      {
+        "name": "movel",
+        "value": "max-width:720px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botão neutro",
+      "kind": "button",
+      "refersTo": "botao-neutro",
+      "description": "Conferir",
+      "html": "<button type=\"button\" class=\"ds-button\">Conferir</button>",
+      "css": ".ds-button{font-family:Lato,'Segoe UI',sans-serif;border:1px solid #b9c7cf;border-radius:5px;padding:9px 12px;min-height:38px;font-size:13px;font-weight:700;line-height:1.3;cursor:pointer;background:var(--paper,#fff);color:var(--ink,#172b3b);}.ds-button:hover:not(:disabled){background:#e4edf0;border-color:#829ca9;}.ds-button:active:not(:disabled){background:#d7e4e8;}.ds-button:focus-visible{outline:3px solid var(--focus,#b45611);outline-offset:3px;}.ds-button:disabled{opacity:.5;cursor:not-allowed;}"
+    },
+    {
+      "name": "Ação em petróleo",
+      "kind": "button",
+      "refersTo": "botao-petroleo",
+      "description": "Confirmar entrada",
+      "html": "<button type=\"button\" class=\"ds-primary\">Confirmar entrada</button>",
+      "css": ".ds-primary{font-family:Lato,'Segoe UI',sans-serif;border:1px solid #b9c7cf;border-radius:5px;padding:9px 12px;min-height:38px;font-size:13px;font-weight:700;line-height:1.3;cursor:pointer;background:var(--accent,#126b73);border-color:var(--accent,#126b73);color:var(--paper,#fff);}.ds-primary:hover:not(:disabled){background:var(--accent-hover,#0b535a);border-color:#829ca9;color:#fff;}.ds-primary:active:not(:disabled){background:#d7e4e8;}.ds-primary:focus-visible{outline:3px solid var(--focus,#b45611);outline-offset:3px;}.ds-primary:disabled{opacity:.5;cursor:not-allowed;}"
+    },
+    {
+      "name": "Ação de texto",
+      "kind": "button",
+      "refersTo": "botao-texto",
+      "description": "Baixar QR PNG",
+      "html": "<button type=\"button\" class=\"ds-text\">Baixar QR PNG</button>",
+      "css": ".ds-text{font-family:Lato,'Segoe UI',sans-serif;border:1px solid #b9c7cf;border-radius:5px;padding:9px 12px;min-height:38px;font-size:13px;font-weight:700;line-height:1.3;cursor:pointer;border:0;border-radius:0;padding:4px 0;min-height:30px;background:transparent;color:var(--accent,#126b73);text-decoration:underline;text-underline-offset:4px;}.ds-text:hover:not(:disabled){background:transparent;color:#083c44;}.ds-text:active:not(:disabled){background:#d7e4e8;}.ds-text:focus-visible{outline:3px solid var(--focus,#b45611);outline-offset:3px;}.ds-text:disabled{opacity:.5;cursor:not-allowed;}"
+    },
+    {
+      "name": "Ação de perigo",
+      "kind": "button",
+      "refersTo": "botao-perigo",
+      "description": "Anular a entrada ativa",
+      "html": "<button type=\"button\" class=\"ds-danger\">Anular a entrada ativa</button>",
+      "css": ".ds-danger{font-family:Lato,'Segoe UI',sans-serif;border:1px solid #b9c7cf;border-radius:5px;padding:9px 12px;min-height:38px;font-size:13px;font-weight:700;line-height:1.3;cursor:pointer;background:transparent;color:var(--error,#9e3028);}.ds-danger:hover:not(:disabled){background:#fbede9;color:#74221d;}.ds-danger:active:not(:disabled){background:#d7e4e8;}.ds-danger:focus-visible{outline:3px solid var(--focus,#b45611);outline-offset:3px;}.ds-danger:disabled{opacity:.5;cursor:not-allowed;}"
+    },
+    {
+      "name": "Campo rotulado",
+      "kind": "input",
+      "refersTo": "campo",
+      "description": "Entrada editável da busca; mensagens de erro são apresentadas pelo aplicativo fora do campo.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-search\">Buscar por nome, ID ou grupo</label><input id=\"ds-search\" type=\"search\" placeholder=\"Digite para filtrar a lista\" autocomplete=\"off\"></div>",
+      "css": ".ds-field{font-family:Lato,'Segoe UI',sans-serif;color:var(--ink,#172b3b);width:100%;}.ds-field label{display:block;font-size:12px;font-weight:700;margin-bottom:7px;}.ds-field input{font-family:Lato,'Segoe UI',sans-serif;border:1px solid #aebfc8;border-radius:4px;background:var(--paper,#fff);color:var(--ink,#172b3b);width:100%;min-width:0;padding:10px;font-size:14px;min-height:41px;caret-color:var(--accent,#126b73);}.ds-field input::placeholder{color:#627580;}.ds-field input:focus-visible{outline:3px solid var(--focus,#b45611);outline-offset:3px;}.ds-field input[readonly]{background:#f0f5f6;}.ds-field input[aria-invalid=true]{border-color:var(--error,#9e3028);}.ds-field input:disabled{opacity:.5;}@media(max-width:720px){.ds-field input{font-size:16px;min-height:44px;}}"
+    },
+    {
+      "name": "Navegação de projeto",
+      "kind": "nav",
+      "description": "Quatro ações sobre o cabeçalho escuro; Salvar projeto recebe preenchimento claro.",
+      "html": "<nav class=\"ds-project-nav\" aria-label=\"Projeto\"><button type=\"button\">Novo encontro</button><button type=\"button\">Abrir projeto</button><button type=\"button\" class=\"ds-save\">Salvar projeto</button><button type=\"button\">Exemplo</button></nav>",
+      "css": ".ds-project-nav{font-family:Lato,'Segoe UI',sans-serif;display:flex;gap:8px;flex-wrap:wrap;background:var(--ink,#172b3b);padding:18px;}.ds-project-nav button{font-family:Lato,'Segoe UI',sans-serif;border:1px solid #b9c7cf;border-radius:5px;padding:9px 12px;min-height:38px;font-size:13px;font-weight:700;line-height:1.3;cursor:pointer;border-color:#667d8b;background:transparent;color:#fff;}.ds-project-nav button:hover:not(:disabled){background:#334b5b;border-color:#93aab7;}.ds-project-nav button:active:not(:disabled){background:#d7e4e8;}.ds-project-nav .ds-save{background:#d8ebee;color:#17343e;border-color:#d8ebee;}.ds-project-nav .ds-save:hover:not(:disabled){background:#bcdde3;color:#17343e;}.ds-project-nav button:focus-visible{outline:3px solid var(--focus,#b45611);outline-offset:3px;}.ds-project-nav button:disabled{opacity:.5;cursor:not-allowed;}@media(max-width:720px){.ds-project-nav{display:grid;grid-template-columns:1fr 1fr;gap:7px;}.ds-project-nav button{font-size:12px;min-height:40px;}}"
+    },
+    {
+      "name": "Etiquetas de presença",
+      "kind": "chip",
+      "refersTo": "etiqueta-presente",
+      "description": "Indicadores sem interação: o estado é escrito, com cor de apoio.",
+      "html": "<div class=\"ds-states\"><span class=\"ds-state ds-present\">Presente</span><span class=\"ds-state\">Ausente</span></div>",
+      "css": ".ds-states{display:flex;align-items:center;gap:10px;}.ds-state{font-family:Lato,'Segoe UI',sans-serif;font-size:11px;font-weight:700;padding:4px 7px;background:#e6ecef;color:#3e5664;}.ds-state.ds-present{background:#d7ebe5;color:#175849;}"
+    },
+    {
+      "name": "Ficha de conferência",
+      "kind": "card",
+      "refersTo": "ficha-conferencia",
+      "description": "Trecho textual da ficha construída: identidade, estado, instrução e ação. O QR real é gerado pelo aplicativo.",
+      "html": "<section class=\"ds-person\"><div class=\"ds-person-name\"><h3>Davi Candeia</h3><span class=\"ds-person-state\">Ausente</span></div><p class=\"ds-person-meta\">pessoa-04 · Grupo Ipê</p><p class=\"ds-person-time\">Nenhuma entrada registrada para este cadastro.</p><p class=\"ds-person-help\">Confira o nome, o ID e o grupo com a pessoa antes de confirmar.</p><button type=\"button\">Confirmar entrada</button><p class=\"ds-person-origin\">Selecionado na lista de exemplo.</p><details class=\"ds-person-code\"><summary>Ver código e opções do cadastro</summary><p>Este código localiza o cadastro. Ele pode ser copiado e não comprova identidade.</p></details></section>",
+      "css": ".ds-person{font-family:Lato,'Segoe UI',sans-serif;color:var(--ink,#172b3b);background:var(--paper,#fff);border:1px solid #bccdd4;padding:21px 20px 0;}.ds-person-name{display:flex;flex-wrap:wrap;gap:10px;align-items:center;}.ds-person-name h3{margin:0;font-size:23px;line-height:1.2;letter-spacing:-.02em;overflow-wrap:anywhere;}.ds-person-state{font-size:11px;font-weight:700;padding:4px 7px;background:#e6ecef;color:#3e5664;}.ds-person p{margin:0;}.ds-person .ds-person-meta{font-size:12px;color:var(--muted,#4c5e68);line-height:1.5;margin-top:9px;overflow-wrap:anywhere;}.ds-person .ds-person-time{font-size:12px;line-height:1.6;margin-top:12px;}.ds-person .ds-person-help{font-size:12px;line-height:1.65;color:var(--muted,#4c5e68);margin:12px 0 15px;max-width:52ch;}.ds-person button{font-family:Lato,'Segoe UI',sans-serif;border:1px solid #b9c7cf;border-radius:5px;padding:9px 12px;min-height:38px;font-size:13px;font-weight:700;line-height:1.3;cursor:pointer;width:100%;background:var(--accent,#126b73);border-color:var(--accent,#126b73);color:#fff;}.ds-person button:hover:not(:disabled){background:var(--accent-hover,#0b535a);border-color:#829ca9;}.ds-person button:active:not(:disabled){background:#d7e4e8;}.ds-person button:focus-visible,.ds-person summary:focus-visible{outline:3px solid var(--focus,#b45611);outline-offset:3px;}.ds-person button:disabled{opacity:.5;cursor:not-allowed;}.ds-person .ds-person-origin{font-size:11px;line-height:1.6;color:var(--muted,#4c5e68);margin-top:10px;}.ds-person-code{margin-top:16px;border-top:1px solid #d8e1e6;padding:12px 0 14px;}.ds-person-code summary{cursor:pointer;color:var(--accent,#126b73);font-size:12px;line-height:1.6;font-weight:700;}.ds-person-code p{font-size:11px;line-height:1.6;color:var(--muted,#4c5e68);margin-top:8px;}@media(max-width:720px){.ds-person{padding:20px 16px 0;}.ds-person-name h3{font-size:22px;}.ds-person button{min-height:44px;}}"
+    },
+    {
+      "name": "Registro do histórico",
+      "kind": "custom",
+      "refersTo": "registro-historico",
+      "description": "Sequência, identidade, tipo, horário local e motivo. A anulação conserva o registro original.",
+      "html": "<ol class=\"ds-history\"><li class=\"ds-history-item\"><span class=\"ds-seq\">04</span><div><h3>Joana Serafim</h3><p class=\"ds-kind\">Entrada</p><p>pessoa-03 · <time datetime=\"2026-01-15T12:08:00.000Z\">15/01/2026, 09:08:00</time></p></div></li><li class=\"ds-history-item ds-void\"><span class=\"ds-seq\">03</span><div><h3>Alex Silva</h3><p class=\"ds-kind\">Anulação da entrada #2</p><p>pessoa-02 · <time datetime=\"2026-01-15T12:06:00.000Z\">15/01/2026, 09:06:00</time></p><p>Entrada atribuída ao cadastro homônimo; identificação conferida e corrigida.</p></div></li></ol>",
+      "css": ".ds-history{font-family:Lato,'Segoe UI',sans-serif;margin:0;list-style:none;padding:0 6px 0 0;border-top:1px solid var(--line,#c9d3d9);color:var(--ink,#172b3b);max-height:436px;overflow-y:auto;}.ds-history-item{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;border-bottom:1px solid var(--line,#c9d3d9);padding:14px 0;}.ds-seq{font-size:12px;color:var(--muted,#4c5e68);font-variant-numeric:tabular-nums;padding-top:3px;}.ds-history-item h3{margin:0;font-size:14px;line-height:1.45;overflow-wrap:anywhere;}.ds-history-item p{margin:3px 0 0;font-size:11px;line-height:1.6;color:var(--muted,#4c5e68);overflow-wrap:anywhere;}.ds-history-item .ds-kind{font-size:12px;color:#176658;}.ds-history-item.ds-void .ds-kind{color:#934022;}.ds-history-item time{font-variant-numeric:tabular-nums;}.ds-history-item.ds-just-added{animation:ds-recorded 180ms cubic-bezier(.16,1,.3,1);}@keyframes ds-recorded{from{outline:2px solid #126b73;outline-offset:2px;}to{outline:0 solid transparent;outline-offset:0;}}@media(max-width:720px){.ds-history{max-height:390px;}.ds-history-item p{font-size:12px;}}@media(prefers-reduced-motion:reduce){.ds-history-item{animation:none!important;}}"
+    },
+    {
+      "name": "Diálogo de confirmação",
+      "kind": "custom",
+      "refersTo": "dialogo-confirmacao",
+      "description": "Amostra aberta da estrutura do diálogo nativo; no aplicativo Cancelar recebe o foco inicial.",
+      "html": "<dialog class=\"ds-dialog\" open aria-labelledby=\"ds-dialog-title\" aria-describedby=\"ds-dialog-description\"><h2 id=\"ds-dialog-title\">Anular a entrada #2?</h2><p id=\"ds-dialog-description\">Alex Silva · pessoa-02. O registro original ficará no histórico e a pessoa ficará ausente.</p><div class=\"ds-dialog-actions\"><button type=\"button\">Cancelar</button><button type=\"button\" class=\"ds-dialog-accept\">Anular entrada</button></div></dialog>",
+      "css": ".ds-dialog{font-family:Lato,'Segoe UI',sans-serif;position:relative;margin:0;background:var(--paper,#fff);color:var(--ink,#172b3b);border:0;border-radius:10px;padding:26px;max-width:min(440px,calc(100vw - 36px));box-shadow:0 16px 60px #172b3b38;}.ds-dialog::backdrop{background:#12273770;}.ds-dialog h2{margin:0 0 12px;font-size:22px;line-height:1.3;}.ds-dialog p{margin:0 0 24px;font-size:14px;line-height:1.65;color:var(--muted,#4c5e68);overflow-wrap:anywhere;}.ds-dialog-actions{display:flex;gap:9px;justify-content:flex-end;}.ds-dialog button{font-family:Lato,'Segoe UI',sans-serif;border:1px solid #b9c7cf;border-radius:5px;padding:9px 12px;min-height:38px;font-size:13px;font-weight:700;line-height:1.3;cursor:pointer;background:var(--paper,#fff);color:var(--ink,#172b3b);}.ds-dialog button:hover:not(:disabled){background:#e4edf0;border-color:#829ca9;}.ds-dialog .ds-dialog-accept{background:var(--accent,#126b73);border-color:var(--accent,#126b73);color:#fff;}.ds-dialog .ds-dialog-accept:hover:not(:disabled){background:var(--accent-hover,#0b535a);}.ds-dialog button:active:not(:disabled){background:#d7e4e8;}.ds-dialog button:focus-visible{outline:3px solid var(--focus,#b45611);outline-offset:3px;}.ds-dialog button:disabled{opacity:.5;cursor:not-allowed;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Caderno da recepção",
+    "overview": "Uma superfície contínua azul-cinza sustenta fichas brancas de conferência e registros separados por linhas finas. A tinta azul mantém a leitura; o petróleo marca localizar, confirmar e abrir opções. A interface tem densidade de ferramenta: identidade, estado e ação permanecem próximos, com texto explícito em cada mudança de presença.\n\nA família visual vem do Mapa de Mesas, fixada em `docs/FAMILIA-VISUAL.md`: Lato local, petróleo e superfícies frias. Este documento registra a implementação própria da Portaria Local em `index.html`, `styles.css` e `src/app.mjs`, conferida nas quatro capturas reais em `.impeccable/review/`. O nome do norte criativo é uma síntese descritiva desta documentação. A construção em código segue preferência previamente confirmada; a composição em faixas permanece uma hipótese após a pergunta opcional sem resposta, conforme o brief da superfície. Nenhuma aprovação dessa composição é alegada.",
+    "keyCharacteristics": [
+      "Superfícies planas, retangulares e separadas por divisórias finas.",
+      "Ficha branca para conferir uma pessoa; histórico com sequência visível.",
+      "Lato local regular e negrito para títulos, dados e ações.",
+      "Petróleo nas ações; estado de presença sempre escrito por extenso.",
+      "Atualização breve no histórico, suprimida com movimento reduzido."
+    ],
+    "rules": [
+      {
+        "name": "The Estado por Extenso Rule",
+        "body": "Presente, ausente, entrada e anulação permanecem escritos; a cor reforça o significado.",
+        "section": "colors"
+      },
+      {
+        "name": "The Uma Família de Trabalho Rule",
+        "body": "A identidade tipográfica permanece em Lato regular e negrito; títulos e ações ganham hierarquia por escala e posição.",
+        "section": "typography"
+      },
+      {
+        "name": "The Trabalho Plano Rule",
+        "body": "Fichas, registros e formulários permanecem planos; a sombra distingue a confirmação modal.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do manter nome, ID e estado próximos da ação de conferir a pessoa.",
+      "Do usar petróleo para ações e texto explícito para estados e consequências.",
+      "Do preservar fichas planas, divisórias finas e a base azul-cinza.",
+      "Do conservar metadados pequenos em `muted`, incluindo a sequência do histórico.",
+      "Do manter foco visível e suprimir a animação do registro com movimento reduzido."
+    ],
+    "donts": [
+      "Don't usar apenas cor para comunicar presença, seleção ou anulação.",
+      "Don't ocultar a entrada original quando uma correção é acrescentada ao histórico.",
+      "Don't aplicar sombra aos painéis comuns; o relevo pertence ao diálogo.",
+      "Don't transportar números de mesas, compartimentos ou atribuição de lugares da referência herdada para esta recepção.",
+      "Don't apresentar a composição provisória como decisão aprovada pelo usuário."
+    ]
+  }
+}

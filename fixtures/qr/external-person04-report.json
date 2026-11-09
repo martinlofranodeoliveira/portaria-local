@@ -1,0 +1,20 @@
+{
+  "file": "external-person04.png",
+  "sha256": "239fe39893c8fad1f5ad8a501a998f7edbea729c62841cf17781a72e056e6134",
+  "bytes": 1133,
+  "width": 296,
+  "height": 296,
+  "decoder": "zxing-cpp 3.1.1",
+  "pillow": "13.0.0",
+  "symbols": 1,
+  "format": "QR Code",
+  "namespace": "oficina-demo-2026",
+  "participantId": "pessoa-04",
+  "payload": "PORTARIA:1:oficina-demo-2026:pessoa-04",
+  "exactTextAndBytes": true,
+  "encoder": "zxing-cpp 3.1.1",
+  "provenance": "ZXing-C++ encoder; not an application/browser download",
+  "errorCorrectionLevel": "M",
+  "scale": 8,
+  "quietZone": true
+}

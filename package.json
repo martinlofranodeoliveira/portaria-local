@@ -1,0 +1,12 @@
+{
+  "name": "portaria-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Recepção local de participantes por busca, código e QR, com presenças e correções registradas.",
+  "license": "MIT",
+  "engines": {"node": ">=22"},
+  "dependencies": {"qrcode": "1.5.4", "jsqr": "1.4.0"},
+  "devDependencies": {"esbuild": "0.28.2"},
+  "scripts": {"test": "node --test", "build": "node scripts/build.mjs", "check": "node scripts/check.mjs", "dev": "node scripts/serve.mjs"}
+}

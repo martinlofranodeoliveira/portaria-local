@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.venv/
+local/
+.openai/
+.env
+.env.*
+__pycache__/
+*.pyc
+.impeccable/config.local.json
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/questions/
+
+.dist-build-*/
+.impeccable/surface-options.json
+.impeccable/surfaces/

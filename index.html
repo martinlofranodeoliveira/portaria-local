@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Recepção local de participantes por busca, código e imagem QR. Confirme presenças, registre correções e guarde seu projeto sem servidor.">
+<meta name="theme-color" content="#172b3b"><meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Portaria Local · recepção e presença</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<script type="module" src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#recepcao">Ir à recepção</a>
+<header class="app-header">
+ <div class="identity"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 28V5h15v23M5 28h22M20 10h7v18M10 11h5M10 17h5M10 23h5"/></svg><div><h1>Portaria Local</h1><p>Identifique. Confira. Confirme a entrada.</p></div></div>
+ <nav class="file-actions" aria-label="Projeto"><button id="new-project">Novo encontro</button><button id="open-project">Abrir projeto</button><button id="save-project" class="save-button">Salvar projeto</button><button id="load-demo">Exemplo</button></nav>
+</header>
+<main>
+ <section class="event-bar" aria-labelledby="event-title"><div><div class="event-title"><h2 id="event-title"></h2><button id="edit-event" class="text-button">Editar encontro</button></div><p id="event-meta"></p></div><span id="demo-label" class="demo-label">Exemplo fictício</span></section>
+ <form id="event-form" class="event-form" hidden novalidate><div><label for="event-name">Nome do encontro</label><input id="event-name" maxlength="240" required></div><div><label for="event-date">Data <span>opcional</span></label><input id="event-date" type="date" min="0001-01-01" max="9999-12-31"></div><div class="form-actions"><button type="submit" class="button-accent">Salvar encontro</button><button type="button" id="cancel-event">Cancelar</button></div><p id="event-error" class="error-text" role="status"></p></form>
+ <div class="attendance-bar" aria-label="Resumo de presenças"><p><strong id="present-count">0</strong> presentes <span>/</span> <strong id="absent-count">0</strong> ausentes <span>de</span> <strong id="total-count">0</strong> participantes</p><p><span id="records-count">0</span> entradas registradas · <span id="corrections-count">0</span> anulações</p></div>
+ <p id="clock-warning" class="warning" hidden></p>
+ <p id="status" role="status" aria-live="polite" class="status">Exemplo fictício carregado. Localizar um cadastro não registra presença.</p>
+ <div class="workspace">
+  <section id="recepcao" class="reception" aria-labelledby="reception-title">
+   <div class="section-heading"><h2 id="reception-title">Recepção</h2><a href="#participants-title">Buscar por nome</a></div>
+   <form id="lookup-form" novalidate><label for="lookup-code">Código do participante</label><div class="lookup-row"><input id="lookup-code" autocomplete="off" spellcheck="false" maxlength="201" placeholder="PORTARIA:1:encontro:participante"><button class="button-accent" type="submit">Localizar</button></div></form>
+   <div class="scan-row"><button id="scan-png" type="button">Ler imagem QR</button><p>PNG local · até 2 MiB · sem câmera</p></div>
+   <div id="selected-person" class="person-panel" hidden>
+    <div class="person-main"><div class="person-name"><h3 id="person-name"></h3><span id="person-status" class="state-label"></span></div><p id="person-meta" class="person-meta"></p><p id="person-timing" class="person-timing"></p><p class="confirm-help">Confira o nome, o ID e o grupo com a pessoa antes de confirmar.</p><button id="check-in" class="button-accent full-width">Confirmar entrada</button><p id="person-origin" class="origin-note"></p></div>
+    <div class="qr-area"><canvas id="person-qr" width="320" height="320" role="img" aria-label="QR localizador do participante selecionado"></canvas><button id="save-qr" class="text-button">Baixar QR PNG</button></div>
+    <details class="code-details"><summary>Ver código e opções do cadastro</summary><label for="person-code">Código copiável</label><input id="person-code" readonly><p>Este código localiza o cadastro. Ele pode ser copiado e não comprova identidade.</p><div class="person-tools"><button id="edit-person">Editar cadastro</button><button id="remove-person" class="danger-button">Remover cadastro</button></div><p id="remove-note"></p></details>
+    <form id="correction-form" class="correction" hidden novalidate><h4 id="correction-title">Corrigir entrada</h4><label for="correction-note">Motivo da anulação</label><input id="correction-note" maxlength="400" placeholder="Explique por que esta entrada deve ser anulada"><p>A entrada original continua no histórico. A pessoa volta a aparecer como ausente.</p><button type="submit" class="danger-button">Anular a entrada ativa</button></form>
+   </div>
+   <div id="no-selection" class="empty-state"><h3>Selecione um cadastro</h3><p>Use o código, uma imagem QR ou a lista abaixo. A presença só muda depois da confirmação.</p></div>
+   <p class="local-note">Horários vêm do relógio deste dispositivo. Salve o projeto antes de sair; não há salvamento automático.</p>
+  </section>
+  <section class="history-panel" aria-labelledby="history-title"><div class="section-heading"><h2 id="history-title">Histórico de registros</h2><span id="history-count"></span></div><p class="history-caption" id="timezone-label"></p><ol id="history-list" class="history-list"></ol><p class="panel-note">A sequência registra a ordem das ações. Anulações mantêm a entrada original e seu motivo.</p></section>
+  <section class="participants-panel" aria-labelledby="participants-title"><div class="section-heading"><div><h2 id="participants-title">Participantes</h2><p>Homônimos são cadastros distintos. Confira o ID.</p></div><button id="add-person">Adicionar participante</button></div><div class="roster-controls"><div><label for="search">Buscar por nome, ID ou grupo</label><input id="search" type="search" placeholder="Digite para filtrar a lista" autocomplete="off"></div><div><label for="state-filter">Presença</label><select id="state-filter"><option value="all">Todos</option><option value="absent">Ausentes</option><option value="present">Presentes</option></select></div><p id="roster-count"></p></div><div class="roster-scroll"><table><thead><tr><th scope="col">Participante / ID</th><th scope="col">Grupo</th><th scope="col">Presença</th><th scope="col">Entrada ativa</th><th scope="col"><span class="visually-hidden">Ação</span></th></tr></thead><tbody id="roster-body"></tbody></table><p id="roster-empty" class="empty-copy" hidden></p></div>
+  </section>
+ </div>
+ <section id="editor" class="editor" hidden aria-labelledby="editor-title"><div class="section-heading"><h2 id="editor-title">Cadastro do participante</h2><p id="editor-context"></p></div><form id="participant-form" novalidate><div><label for="participant-id">ID estável</label><input id="participant-id" maxlength="40" autocomplete="off" spellcheck="false" required><p class="field-help">Letras A–Z, números, hífen ou sublinhado. Até 40 caracteres.</p></div><div><label for="participant-name">Nome</label><input id="participant-name" maxlength="200" required></div><div><label for="participant-group">Grupo <span>opcional</span></label><input id="participant-group" maxlength="120"></div><div class="form-actions"><button type="submit" class="button-accent">Salvar cadastro</button><button type="button" id="cancel-person">Cancelar edição</button></div><p id="participant-error" class="error-text" role="status"></p></form></section>
+ <section class="files" aria-labelledby="files-title"><div><h2 id="files-title">Arquivos do encontro</h2><p>JSON conserva cadastros e histórico. CSVs são relatórios para planilha; a lista CSV de entrada só substitui cadastros antes do primeiro registro.</p></div><div class="file-grid"><button id="attendance-csv">Baixar presenças CSV</button><button id="history-csv">Baixar histórico CSV</button><button id="import-csv">Importar participantes CSV</button><button id="template-csv" class="text-button">Baixar modelo de lista CSV</button></div></section>
+ <p class="limits-note">Até 300 participantes e 5.000 registros. Um projeto por navegador; sem sincronização. O backup é editável e o histórico não é inviolável. <a href="https://github.com/martinlofranodeoliveira/portaria-local#da-lista-à-entrada-confirmada">Guia de uso</a></p>
+</main>
+<footer><a href="https://lofranotecnologia.com.br/">LOFRANO TECNOLOGIA</a><span>Código aberto · MIT · arquivos locais</span><a href="https://github.com/martinlofranodeoliveira/portaria-local">Código no GitHub</a></footer>
+<input id="project-file" type="file" accept=".json,application/json" hidden><input id="csv-file" type="file" accept=".csv,text/csv" hidden><input id="qr-file" type="file" accept=".png,image/png" hidden>
+<dialog id="confirm-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description"><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-actions"><button id="dialog-cancel">Cancelar</button><button id="dialog-accept" class="button-accent">Confirmar</button></div></dialog>
+<noscript>Ative JavaScript para usar a recepção local. Os arquivos não são enviados a um servidor pela aplicação.</noscript>
+</body></html>
