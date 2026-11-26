@@ -2,6 +2,8 @@
 
 Receba participantes de um pequeno encontro com busca, código copiável ou imagem QR. Confira a pessoa e confirme sua entrada; repetições mostram a presença existente, e correções ficam registradas com motivo.
 
+[Explorar o caso de controle de entrada na Lofrano Tecnologia](https://lofranotecnologia.com.br/aplicacoes/portaria-local.html)
+
 Uma aplicação estática em português, com dados na memória da aba e arquivos explícitos para guardar o trabalho. Feita por [LOFRANO TECNOLOGIA](https://lofranotecnologia.com.br/), sob a [licença MIT](LICENSE).
 
 [Abrir demonstração](https://martinlofranodeoliveira.github.io/portaria-local/) · [Baixar uma versão](https://github.com/martinlofranodeoliveira/portaria-local/releases) · [Conferir a validação](docs/VALIDACAO.md)
