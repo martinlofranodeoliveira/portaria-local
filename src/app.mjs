@@ -97,6 +97,10 @@ function locate(payload, origin) {
 }
 function renderTotals() {
   const counts = summary(project);
+  const progress = $('attendance-progress');
+  progress.max = Math.max(1, counts.participants);
+  progress.value = counts.present;
+  progress.setAttribute('aria-valuetext', `${counts.present} de ${counts.participants} participantes presentes`);
   text('present-count', counts.present); text('absent-count', counts.absent); text('total-count', counts.participants);
   text('records-count', counts.checkIns); text('corrections-count', counts.corrections); text('history-count', `${counts.historyEvents} registros`);
   $('clock-warning').hidden = !counts.clockReversals.length;

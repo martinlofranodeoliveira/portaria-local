@@ -3,6 +3,7 @@ export const PUBLIC_FILES = Object.freeze([
   'index.html',
   'styles.css',
   'logo.svg',
+  'assets/credenciais.webp',
   'assets/lato-regular.ttf',
   'assets/lato-bold.ttf',
   'assets/LATO-LICENSE.txt',
